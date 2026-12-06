@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" fill="#C85A32" stroke="#2C1E1A" stroke-width="3" />
+  <text
+    x="32"
+    y="45"
+    text-anchor="middle"
+    fill="#F6F1E9"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="40"
+    font-weight="700"
+  >
+    K
+  </text>
+</svg>
