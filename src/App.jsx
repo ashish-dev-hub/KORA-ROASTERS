@@ -1,6 +1,8 @@
 import { useRef, useState } from "react";
 import Header from "./components/Header";
 import MobileMenu from "./components/MobileMenu";
+import Hero from "./components/Hero";
+import EstateStrip from "./components/EstateStrip";
 import Footer from "./components/Footer";
 
 const PLACEHOLDER_SECTIONS = [
@@ -30,6 +32,9 @@ export default function App() {
       />
 
       <main className="flex-1">
+        <Hero />
+        <EstateStrip />
+
         {PLACEHOLDER_SECTIONS.map((section) => (
           <section
             key={section.id}
