@@ -6,6 +6,7 @@ import EstateStrip from "./components/EstateStrip";
 import Catalog from "./components/Catalog";
 import Story from "./components/Story";
 import RoastTimeline from "./components/RoastTimeline";
+import TastingRoom from "./components/TastingRoom";
 import CartDrawer from "./components/CartDrawer";
 import Footer from "./components/Footer";
 
@@ -15,6 +16,11 @@ export default function App() {
   const [roast, setRoast] = useState("All");
   const menuButtonRef = useRef(null);
   const cartButtonRef = useRef(null);
+
+  function handleSelectRoast(level) {
+    setRoast(level);
+    document.getElementById("shop")?.scrollIntoView();
+  }
 
   return (
     <div id="top" className="min-h-screen flex flex-col bg-cream text-ink">
@@ -45,21 +51,10 @@ export default function App() {
         <Catalog roast={roast} setRoast={setRoast} />
         <Story />
         <RoastTimeline />
-
-        <section
-          id="visit"
-          className="scroll-mt-16 md:scroll-mt-[72px] max-w-[1280px] mx-auto px-6 md:px-12 py-16 md:py-24 border-b border-ink/20"
-        >
-          <p className="font-mono text-xs uppercase tracking-[0.08em] text-ink/70 mb-3">
-            #visit
-          </p>
-          <h2 className="font-display font-semibold text-3xl md:text-4xl text-ink">
-            Come and taste it first.
-          </h2>
-        </section>
+        <TastingRoom />
       </main>
 
-      <Footer />
+      <Footer onSelectRoast={handleSelectRoast} />
     </div>
   );
 }
