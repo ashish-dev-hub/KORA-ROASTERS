@@ -149,6 +149,7 @@ export function CartProvider({ children }) {
     () => ({
       ...derived,
       dispatch,
+      add: (id) => dispatch({ type: "ADD", id }),
       addItem: (id) => dispatch({ type: "ADD", id }),
       incrementItem: (id) => dispatch({ type: "INCREMENT", id }),
       decrementItem: (id) => dispatch({ type: "DECREMENT", id }),
