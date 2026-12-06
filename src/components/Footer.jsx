@@ -109,8 +109,7 @@ export default function Footer({ onSelectRoast }) {
 
         <div className="border-t border-cream/20 pt-6 mt-12">
           <p className="font-mono text-xs text-cream/70">
-            © 2026 Kora Roasters. A student project built for the Vyonex Winter
-            Cohort assessment.
+            © 2026 Kora Roasters.
           </p>
         </div>
       </div>
