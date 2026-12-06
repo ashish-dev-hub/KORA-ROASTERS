@@ -56,6 +56,8 @@ function MenuIcon({ open }) {
 
 export default function Header({
   onOpenCart,
+  cartOpen = false,
+  cartButtonRef,
   menuOpen,
   onToggleMenu,
   menuButtonRef,
@@ -96,8 +98,10 @@ export default function Header({
 
         <div className="flex items-center gap-1">
           <button
+            ref={cartButtonRef}
             type="button"
             onClick={onOpenCart}
+            aria-expanded={cartOpen}
             aria-label={
               count > 0
                 ? `Open shopping bag, ${count} ${count === 1 ? "item" : "items"}`

@@ -4,6 +4,7 @@ import MobileMenu from "./components/MobileMenu";
 import Hero from "./components/Hero";
 import EstateStrip from "./components/EstateStrip";
 import Catalog from "./components/Catalog";
+import CartDrawer from "./components/CartDrawer";
 import Footer from "./components/Footer";
 
 const PLACEHOLDER_SECTIONS = [
@@ -14,13 +15,17 @@ const PLACEHOLDER_SECTIONS = [
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [cartOpen, setCartOpen] = useState(false);
   const [roast, setRoast] = useState("All");
   const menuButtonRef = useRef(null);
+  const cartButtonRef = useRef(null);
 
   return (
     <div id="top" className="min-h-screen flex flex-col bg-cream text-ink">
       <Header
-        onOpenCart={() => {}}
+        onOpenCart={() => setCartOpen(true)}
+        cartOpen={cartOpen}
+        cartButtonRef={cartButtonRef}
         menuOpen={menuOpen}
         onToggleMenu={() => setMenuOpen((prev) => !prev)}
         menuButtonRef={menuButtonRef}
@@ -30,6 +35,12 @@ export default function App() {
         open={menuOpen}
         onClose={() => setMenuOpen(false)}
         returnFocusRef={menuButtonRef}
+      />
+
+      <CartDrawer
+        open={cartOpen}
+        onClose={() => setCartOpen(false)}
+        returnFocusRef={cartButtonRef}
       />
 
       <main className="flex-1">
