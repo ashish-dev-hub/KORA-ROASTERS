@@ -3,10 +3,10 @@ import Header from "./components/Header";
 import MobileMenu from "./components/MobileMenu";
 import Hero from "./components/Hero";
 import EstateStrip from "./components/EstateStrip";
+import Catalog from "./components/Catalog";
 import Footer from "./components/Footer";
 
 const PLACEHOLDER_SECTIONS = [
-  { id: "shop", title: "The beans" },
   { id: "story", title: "We buy from people we've met." },
   { id: "process", title: "How we roast" },
   { id: "visit", title: "Come and taste it first." },
@@ -14,6 +14,7 @@ const PLACEHOLDER_SECTIONS = [
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [roast, setRoast] = useState("All");
   const menuButtonRef = useRef(null);
 
   return (
@@ -34,6 +35,7 @@ export default function App() {
       <main className="flex-1">
         <Hero />
         <EstateStrip />
+        <Catalog roast={roast} setRoast={setRoast} />
 
         {PLACEHOLDER_SECTIONS.map((section) => (
           <section
