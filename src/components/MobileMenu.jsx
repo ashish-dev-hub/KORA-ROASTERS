@@ -20,7 +20,7 @@ export default function MobileMenu({ open, onClose, returnFocusRef }) {
     if (open) {
       firstLinkRef.current?.focus();
     } else if (wasOpenRef.current) {
-      returnFocusRef?.current?.focus();
+      returnFocusRef?.current?.focus({ preventScroll: true });
     }
     wasOpenRef.current = open;
   }, [open, returnFocusRef]);

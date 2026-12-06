@@ -143,7 +143,7 @@ export default function CartDrawer({ open, onClose, returnFocusRef }) {
     } else {
       setDemoNotice(false);
       if (wasOpenRef.current) {
-        returnFocusRef?.current?.focus();
+        returnFocusRef?.current?.focus({ preventScroll: true });
       }
     }
     wasOpenRef.current = open;
