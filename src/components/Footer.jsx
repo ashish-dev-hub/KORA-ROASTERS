@@ -43,7 +43,7 @@ export default function Footer({ onSelectRoast }) {
                   <button
                     type="button"
                     onClick={() => onSelectRoast?.(item.roast)}
-                    className="inline-flex items-center min-h-[44px] sm:min-h-[32px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
+                    className="inline-flex items-center min-h-[44px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
                   >
                     {item.label}
                   </button>
@@ -62,7 +62,7 @@ export default function Footer({ onSelectRoast }) {
                 <li key={item.label}>
                   <a
                     href={item.href}
-                    className="inline-flex items-center min-h-[44px] sm:min-h-[32px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
+                    className="inline-flex items-center min-h-[44px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
                   >
                     {item.label}
                   </a>
@@ -80,7 +80,7 @@ export default function Footer({ onSelectRoast }) {
               <li>
                 <a
                   href="mailto:hello@kora-roasters.example"
-                  className="inline-flex items-center min-h-[44px] sm:min-h-[32px] font-mono text-xs text-cream/85 hover:text-terracotta transition-colors duration-150 break-all"
+                  className="inline-flex items-center min-h-[44px] font-mono text-xs text-cream/85 hover:text-terracotta transition-colors duration-150 break-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
                 >
                   hello@kora-roasters.example
                 </a>
@@ -88,7 +88,7 @@ export default function Footer({ onSelectRoast }) {
               <li>
                 <a
                   href="tel:+918040000000"
-                  className="inline-flex items-center min-h-[44px] sm:min-h-[32px] font-mono text-xs text-cream/85 hover:text-terracotta transition-colors duration-150"
+                  className="inline-flex items-center min-h-[44px] font-mono text-xs text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
                 >
                   +91 80 4000 0000
                 </a>
@@ -98,7 +98,7 @@ export default function Footer({ onSelectRoast }) {
                   href="https://www.google.com/maps/search/?api=1&query=Lavelle+Road+Bengaluru"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center min-h-[44px] sm:min-h-[32px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150"
+                  className="inline-flex items-center min-h-[44px] font-sans text-sm text-cream/85 hover:text-terracotta transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
                 >
                   Get directions
                 </a>

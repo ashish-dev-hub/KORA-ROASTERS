@@ -34,7 +34,7 @@ export default function Hero() {
               SMALL-BATCH · SINGLE-ORIGIN · INDIA
             </p>
 
-            <h1 className="font-display font-bold text-[clamp(2.75rem,8vw,7rem)] leading-[0.95] tracking-[-0.02em] text-ink">
+            <h1 className="font-display font-bold text-[clamp(2.25rem,8vw,7rem)] leading-[0.95] tracking-[-0.02em] text-ink">
               Roasted small.
               <br />
               <em className="italic text-terracotta">Poured slow.</em>

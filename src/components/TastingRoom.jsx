@@ -85,13 +85,13 @@ export default function TastingRoom() {
             <div className="flex flex-col gap-1 font-mono text-xs text-ink/80">
               <a
                 href="tel:+918040000000"
-                className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-terracotta underline-offset-4 hover:underline"
+                className="inline-flex items-center min-h-[44px] hover:text-terracotta underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
               >
                 +91 80 4000 0000
               </a>
               <a
                 href="mailto:hello@kora-roasters.example"
-                className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-terracotta underline-offset-4 hover:underline"
+                className="inline-flex items-center min-h-[44px] hover:text-terracotta underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink break-all"
               >
                 hello@kora-roasters.example
               </a>

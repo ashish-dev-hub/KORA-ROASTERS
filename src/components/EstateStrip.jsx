@@ -11,7 +11,7 @@ export default function EstateStrip() {
           {ESTATES.map((estate) => (
             <div
               key={estate.name}
-              className="py-5 md:py-6 md:px-6 first:md:pl-0 last:md:pr-0 flex items-baseline justify-between gap-4"
+              className="py-5 md:py-6 md:px-6 first:md:pl-0 last:md:pr-0 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"
             >
               <h2 className="font-display font-semibold text-xl text-ink">
                 {estate.name}
